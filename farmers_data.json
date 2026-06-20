@@ -546,5 +546,29 @@
     {
         "timestamp": "2026-06-18T00:18:15.414671",
         "log_data": "Crop yield analysis and improvement advice provided to farmer."
+    },
+    {
+        "timestamp": "2026-06-18T01:24:17.919729",
+        "log_data": "Karachi mein mausam 29.4\u00b0C hai, aur kisan ko apni fasal ke liye irrigation, spraying, aur fertilizer dena chahiye."
+    },
+    {
+        "timestamp": "2026-06-18T01:24:49.741712",
+        "log_data": "Crop yield analysis and improvement advice given to farmer"
+    },
+    {
+        "timestamp": "2026-06-18T01:24:52.425635",
+        "log_data": "Crop yield analysis"
+    },
+    {
+        "timestamp": "2026-06-18T02:45:03.694181",
+        "log_data": "Crop yield analysis and improvement advice given to farmer"
+    },
+    {
+        "timestamp": "2026-06-18T02:45:07.243820",
+        "log_data": "Crop yield analysis"
+    },
+    {
+        "timestamp": "2026-06-18T02:45:18.289922",
+        "log_data": "Islamabad ka mausam: 27.5\u00b0C, Clear sky. Irrigation, spraying, fertilizer ka istemal karna chahiye."
     }
 ]

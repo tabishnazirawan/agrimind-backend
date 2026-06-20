@@ -3,6 +3,5 @@ my_venv/
 stable_venv/
 __pycache__/
 *.pyc
-flask_log.txt
-uploads/*
+uploads/
 .env

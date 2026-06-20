@@ -1029,5 +1029,16 @@ def delegate_agent_orchestration_loop():
         }), 500
 # ---------------------------------------------------------
 if __name__ == "__main__":
-    port = int(os.environ.get("PORT", 5000))
-    app.run(host="0.0.0.0", port=port, debug=False)
+
+    app.run(host="0.0.0.0", port=5000, debug=True)
+
+
+# ── Crop Yield V2 (crop_yield_model.pkl) ─────────────────────
+import pandas as pd
+
+crop_yield_model = None
+try:
+    crop_yield_model = joblib.load(os.path.join(MODEL_DIR, "crop_yield_model.pkl"))
+    logger.info("✅ Crop Yield V2 model loaded")
+except Exception as e:
+    logger.error(f"❌ Crop Yield V2 load failed: {e}")
